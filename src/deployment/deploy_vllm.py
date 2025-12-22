@@ -56,13 +56,15 @@ merge_image = (
 )
 
 # =============================================================================
-# Image for vLLM serving
+# Image for vLLM serving (using nightly for ERNIE-4.5-VL support)
 # =============================================================================
 vllm_image = (
-    modal.Image.debian_slim(python_version="3.11")
+    modal.Image.debian_slim(python_version="3.12")
     .apt_install("git")
+    .run_commands(
+        "pip install -U vllm --extra-index-url https://wheels.vllm.ai/nightly"
+    )
     .pip_install(
-        "vllm>=0.6.0",
         "transformers>=4.45.0",
         "pillow",
         "sentencepiece",
@@ -206,17 +208,31 @@ class GaugeReaderVLLM:
             image_data = base64.b64decode(request["image"])
             image = Image.open(BytesIO(image_data)).convert("RGB")
 
-            # Build prompt for vLLM
+            # Build messages in OpenAI chat format for ERNIE-VL
+            # Use data URI format for base64 image
             question = "What is the reading on this gauge? Reply with only the number."
 
-            # vLLM vision format
-            prompt = {
-                "prompt": question,
-                "multi_modal_data": {"image": image},
-            }
+            # Convert PIL image to base64 data URI
+            buffered = BytesIO()
+            image.save(buffered, format="JPEG")
+            img_base64 = base64.b64encode(buffered.getvalue()).decode("utf-8")
+            data_uri = f"data:image/jpeg;base64,{img_base64}"
 
-            # Generate
-            outputs = self.llm.generate([prompt], self.sampling_params)
+            messages = [
+                {
+                    "role": "user",
+                    "content": [
+                        {"type": "image_url", "image_url": {"url": data_uri}},
+                        {"type": "text", "text": question},
+                    ]
+                }
+            ]
+
+            # Use vLLM chat interface
+            outputs = self.llm.chat(
+                messages=messages,
+                sampling_params=self.sampling_params,
+            )
             raw_response = outputs[0].outputs[0].text.strip()
 
             # Parse number
