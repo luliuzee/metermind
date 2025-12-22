@@ -1,5 +1,9 @@
 # MeterMind
 
+> **ERNIE AI Developer Challenge 2025 Submission**
+>
+> Fine-tuning ERNIE-4.5-VL for industrial gauge reading with 100x inference speedup.
+
 **Fine-tuning Vision-Language Models for Precise Analog Gauge Reading**
 
 MeterMind is a complete pipeline for training AI models to accurately read analog gauges, meters, and dials. It includes synthetic data generation, model fine-tuning on Modal, and comprehensive evaluation tools.
