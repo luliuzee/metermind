@@ -154,7 +154,10 @@ def merge_model():
     memory=131072,  # 128GB RAM
     volumes={MODEL_DIR: model_volume},
     scaledown_window=300,
-    secrets=[modal.Secret.from_name("huggingface-secret")],
+    secrets=[
+        modal.Secret.from_name("huggingface-secret"),
+        modal.Secret.from_name("metermind-api-key"),
+    ],
 )
 class GaugeReaderVLLM:
     """
@@ -195,13 +198,20 @@ class GaugeReaderVLLM:
         """
         Read gauge from base64 image.
 
-        Request:  {"image": "<base64>"}
+        Request:  {"image": "<base64>", "api_key": "<your-api-key>"}
         Response: {"reading": 42.0, "raw": "42"}
         """
+        import os
         import base64
         import re
         from PIL import Image
         from io import BytesIO
+
+        # Verify API key
+        expected_key = os.environ.get("API_KEY")
+        provided_key = request.get("api_key")
+        if not provided_key or provided_key != expected_key:
+            return {"error": "Invalid or missing API key", "status": 401}
 
         try:
             # Decode image
