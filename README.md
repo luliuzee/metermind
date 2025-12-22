@@ -218,10 +218,14 @@ If you use MeterMind in your research, please cite:
 
 MIT License - see LICENSE file for details.
 
+## Model Weights
+
+Fine-tuned LoRA adapter available on HuggingFace:
+
+**[luliuzee/metermind-ernie-gauge-lora](https://huggingface.co/luliuzee/metermind-ernie-gauge-lora)**
+
 ## Acknowledgments
 
 - [ERNIE-4.5-VL](https://huggingface.co/baidu/ernie-4.5-vl-28b-a3b) by Baidu
 - [Unsloth](https://github.com/unslothai/unsloth) for efficient fine-tuning
 - [Modal](https://modal.com) for cloud GPU infrastructure
-# metermind
-# metermind

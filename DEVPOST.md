@@ -69,8 +69,8 @@ ERNIE's vision-language capabilities proved ideal for this task:
 
 ## Repository & Resources
 
-- **Code:** Full training pipeline, synthetic data generation, evaluation scripts
-- **Model Weights:** LoRA adapter on HuggingFace (open-source)
+- **Code:** [github.com/luliuzee/metermind](https://github.com/luliuzee/metermind) - Full training pipeline, synthetic data generation, evaluation scripts
+- **Model Weights:** [huggingface.co/luliuzee/metermind-ernie-gauge-lora](https://huggingface.co/luliuzee/metermind-ernie-gauge-lora) - LoRA adapter (open-source)
 - **Documentation:** Complete README with reproduction instructions
 
 ---
