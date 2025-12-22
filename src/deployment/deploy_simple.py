@@ -105,6 +105,10 @@ class GaugeReader:
             image_data = base64.b64decode(request["image"])
             image = Image.open(BytesIO(image_data)).convert("RGB")
 
+            # Resize large images to prevent OOM (model trained on 512x512)
+            if image.width > 512 or image.height > 512:
+                image = image.resize((512, 512), Image.LANCZOS)
+
             # Build prompt - EXACT same as training code
             question = "What is the reading on this gauge? Reply with only the number."
             messages = [

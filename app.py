@@ -8,6 +8,7 @@ import gradio as gr
 import requests
 import base64
 from io import BytesIO
+from PIL import Image
 
 # Configuration - set these environment variables
 API_URL = os.environ.get("METERMIND_API_URL", "")
@@ -23,6 +24,10 @@ def read_gauge(image):
         return "Error: Set METERMIND_API_URL and METERMIND_API_KEY"
 
     try:
+        # Resize large images to prevent OOM (model trained on 512x512)
+        if image.width > 512 or image.height > 512:
+            image = image.resize((512, 512), Image.LANCZOS)
+
         # Convert PIL image to base64
         buffer = BytesIO()
         image.save(buffer, format="PNG")
