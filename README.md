@@ -127,6 +127,59 @@ response = requests.post(
 print(response.json())  # {"reading": 70.0, "raw": "70"}
 ```
 
+## Deployment with vLLM
+
+For production use, we provide a vLLM-based deployment that achieves **~100x faster inference**.
+
+### Performance Comparison
+
+| Deployment | Warm Latency | Cold Start |
+|------------|--------------|------------|
+| `deploy_simple.py` (Unsloth) | ~110s | ~2 min |
+| `deploy_vllm.py` (vLLM) | **~0.85s** | ~2.5 min |
+
+### Key Findings
+
+- **vLLM nightly required**: ERNIE-4.5-VL support requires vLLM nightly build (`--extra-index-url https://wheels.vllm.ai/nightly`)
+- **Model merging**: LoRA adapter must be merged with base model and pushed to HuggingFace (vLLM doesn't support LoRA adapters directly for this model)
+- **Processor configs**: Must push `preprocessor_config.json` alongside merged weights for vLLM's image processor
+- **Prompt format**: Uses OpenAI chat format with base64 data URI for images
+
+### Setup
+
+```bash
+# 1. Create secrets
+modal secret create huggingface-secret HF_TOKEN=hf_your_token
+modal secret create metermind-api-key API_KEY=your-secret-key
+
+# 2. Merge LoRA and push to HuggingFace (one-time)
+modal run src/deployment/deploy_vllm.py::merge_model
+
+# 3. Deploy vLLM server
+modal deploy src/deployment/deploy_vllm.py
+```
+
+### Usage
+
+```python
+import requests
+import base64
+
+with open("gauge.png", "rb") as f:
+    image_b64 = base64.b64encode(f.read()).decode()
+
+response = requests.post(
+    "https://your-vllm-endpoint.modal.run",
+    json={"image": image_b64, "api_key": "your-api-key"}
+)
+print(response.json())  # {"reading": 70.0, "raw": "70"}
+```
+
+### Model Weights
+
+- **LoRA Adapter**: [luliuzee/metermind-ernie-gauge-lora](https://huggingface.co/luliuzee/metermind-ernie-gauge-lora)
+- **Merged Model** (for vLLM): [luliuzee/metermind-ernie-merged](https://huggingface.co/luliuzee/metermind-ernie-merged)
+
 ## Project Structure
 
 ```
@@ -159,8 +212,12 @@ MeterMind/
 │   │   ├── prepare_data.py         # Convert to training format
 │   │   └── modal_finetune.py       # Modal cloud training script
 │   │
-│   └── evaluation/                 # Evaluation tools
-│       └── baseline_eval.py        # Baseline API evaluation
+│   ├── evaluation/                 # Evaluation tools
+│   │   └── baseline_eval.py        # Baseline API evaluation
+│   │
+│   └── deployment/                 # Modal deployments
+│       ├── deploy_simple.py        # Unsloth-based (~110s/inference)
+│       └── deploy_vllm.py          # vLLM-based (~0.85s/inference)
 │
 ├── scripts/                        # Shell utility scripts
 │   ├── generate_data.sh
