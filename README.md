@@ -82,6 +82,51 @@ modal run src/training/modal_finetune.py --list-exp
 modal run src/training/modal_finetune.py --eval-only my_experiment
 ```
 
+## Web App
+
+A simple Gradio interface for testing the deployed model.
+
+### 1. Deploy Your Own Modal Endpoint
+
+```bash
+# Create a Modal secret for your API key
+modal secret create metermind-api-key API_KEY="your-secret-key"
+
+# Deploy the endpoint
+modal deploy src/deployment/deploy_simple.py
+```
+
+Note the endpoint URL from the output (e.g., `https://your-name--metermind-simple-gaugereader-predict.modal.run`)
+
+### 2. Run the Gradio App
+
+```bash
+# Set environment variables
+export METERMIND_API_URL="https://your-endpoint.modal.run"
+export METERMIND_API_KEY="your-secret-key"
+
+# Run the app
+python app.py
+```
+
+Open http://localhost:7860, upload a gauge image, and get the reading.
+
+### Direct API Usage
+
+```python
+import requests
+import base64
+
+with open("gauge.png", "rb") as f:
+    image_b64 = base64.b64encode(f.read()).decode()
+
+response = requests.post(
+    "https://your-endpoint.modal.run",
+    json={"image": image_b64, "api_key": "your-api-key"}
+)
+print(response.json())  # {"reading": 70.0, "raw": "70"}
+```
+
 ## Project Structure
 
 ```

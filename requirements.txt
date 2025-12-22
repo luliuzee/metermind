@@ -37,3 +37,7 @@ protobuf
 # Optional: for notebook support
 jupyter
 ipywidgets
+
+# Gradio web app
+gradio>=4.0.0
+requests>=2.28.0
