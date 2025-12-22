@@ -1,0 +1,39 @@
+# MeterMind - Requirements
+# Fine-tuning Vision-Language Models for Analog Gauge Reading
+
+# Core ML
+torch>=2.0.0
+torchvision
+transformers>=4.56.0
+accelerate
+peft
+trl>=0.22.0
+bitsandbytes
+
+# Vision
+pillow>=10.0.0
+opencv-python-headless>=4.8.0
+
+# Data processing
+numpy>=1.24.0
+tqdm
+
+# Modal cloud training
+modal
+
+# Unsloth for efficient fine-tuning
+# Install separately:
+# pip install "unsloth_zoo @ git+https://github.com/unslothai/unsloth-zoo.git"
+# pip install "unsloth @ git+https://github.com/unslothai/unsloth.git"
+
+# API clients
+openai>=1.0.0
+
+# Utilities
+einops
+sentencepiece
+protobuf
+
+# Optional: for notebook support
+jupyter
+ipywidgets

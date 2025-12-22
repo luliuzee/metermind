@@ -1,0 +1,19 @@
+{
+  "experiment_id": "test_50steps_v2",
+  "model": "unsloth/ERNIE-4.5-VL-28B-A3B-PT",
+  "dataset": "synthetic_gauge",
+  "r": 8,
+  "alpha": 16,
+  "dropout": 0.0,
+  "lr": 0.0002,
+  "max_steps": 50,
+  "batch_size": 1,
+  "grad_accum": 2,
+  "effective_batch_size": 2,
+  "warmup_steps": 10,
+  "weight_decay": 0.001,
+  "lr_scheduler": "linear",
+  "optim": "adamw_8bit",
+  "max_seq_length": 1024,
+  "seed": 3407
+}

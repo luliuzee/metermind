@@ -1,0 +1,125 @@
+# MeterMind Default Configuration
+# Training hyperparameters for ERNIE-4.5-VL fine-tuning
+
+# Model Configuration
+model:
+  name: "unsloth/ERNIE-4.5-VL-28B-A3B-PT"
+  trust_remote_code: true
+  dtype: "bfloat16"
+  load_in_4bit: false
+
+# LoRA Configuration
+lora:
+  r: 8
+  alpha: 16
+  dropout: 0.0
+  bias: "none"
+  use_rslora: false
+  target_modules:
+    - "q_proj"
+    - "k_proj"
+    - "v_proj"
+    - "o_proj"
+    - "gate_proj"
+    - "up_proj"
+    - "down_proj"
+    - "fc1"
+    - "fc2"
+
+# Training Configuration
+training:
+  # Batch settings
+  batch_size: 1
+  gradient_accumulation_steps: 2
+  effective_batch_size: 2  # batch_size * gradient_accumulation
+
+  # Learning rate
+  learning_rate: 2.0e-4
+  lr_scheduler: "linear"
+  warmup_steps: 10
+
+  # Optimization
+  optimizer: "adamw_8bit"
+  weight_decay: 0.001
+  max_grad_norm: 1.0
+
+  # Sequence length
+  max_seq_length: 1024
+
+  # Training duration
+  epochs: 1
+  max_steps: 285  # 570 samples / 2 effective batch = 285 steps per epoch
+
+  # Reproducibility
+  seed: 3407
+
+# Data Configuration
+data:
+  train_file: "data/synthetic/train.json"
+  val_file: "data/synthetic/val.json"
+  images_dir: "data/synthetic/images"
+
+  # Dataset stats
+  total_samples: 600
+  train_samples: 570
+  val_samples: 30
+
+  # Gauge types
+  gauge_types:
+    - name: "standard_pressure"
+      scale_min: 0
+      scale_max: 100
+      unit: "PSI"
+    - name: "glycerin_filled"
+      scale_min: 0
+      scale_max: 100
+      unit: "PSI"
+    - name: "bimetal_thermo"
+      scale_min: 0
+      scale_max: 250
+      unit: "°F"
+
+# Generation Configuration
+generation:
+  image_size: 512
+  images_per_type: 200
+
+  # Effect probabilities
+  perspective_probability: 0.8
+  damage_distribution:
+    none: 0.30
+    light: 0.50
+    medium: 0.15
+    heavy: 0.05
+
+  # Lighting types
+  lighting_types:
+    - "natural_daylight"
+    - "indoor_soft"
+    - "industrial"
+    - "harsh_sun"
+    - "low_light"
+    - "studio"
+
+# Evaluation Configuration
+evaluation:
+  tolerances:
+    - 0    # Exact match
+    - 1    # Within ±1
+    - 2    # Within ±2
+    - 5    # Within ±5
+    - 10   # Within ±10
+
+  metrics:
+    - "mse"
+    - "mae"
+    - "rmse"
+    - "accuracy"
+
+# Modal Configuration
+modal:
+  app_name: "ernie-synthetic-gauge-finetuning"
+  volume_name: "synthetic-gauge-data"
+  gpu: "B200"
+  memory: 65536  # 64GB
+  timeout: 28800  # 8 hours

@@ -1,0 +1,310 @@
+{
+  "experiment_id": "synthetic_1epoch",
+  "metrics": {
+    "total": 30,
+    "valid_predictions": 30,
+    "parse_rate": 1.0,
+    "mse": 0.8667,
+    "mae": 0.6,
+    "rmse": 0.9309,
+    "max_error": 2.0,
+    "min_error": 0,
+    "exact_match": 0.5333,
+    "within_1": 0.8667,
+    "within_2": 1.0,
+    "within_5": 1.0,
+    "within_10": 1.0,
+    "by_gauge_type": {
+      "bimetal_thermo": {
+        "count": 10,
+        "mae": 1.0,
+        "rmse": 1.3416,
+        "within_5": 1.0
+      },
+      "standard_pressure": {
+        "count": 10,
+        "mae": 0.5,
+        "rmse": 0.7071,
+        "within_5": 1.0
+      },
+      "glycerin_filled": {
+        "count": 10,
+        "mae": 0.3,
+        "rmse": 0.5477,
+        "within_5": 1.0
+      }
+    }
+  },
+  "results": [
+    {
+      "question_id": "synthetic_bimetal_thermo_196",
+      "gauge_type": "bimetal_thermo",
+      "ground_truth": 53,
+      "predicted": 53.0,
+      "raw_response": "53\n\n\n\n53\n\n\n\n53\n\n\n\n53",
+      "absolute_error": 0.0,
+      "squared_error": 0.0
+    },
+    {
+      "question_id": "synthetic_standard_pressure_194",
+      "gauge_type": "standard_pressure",
+      "ground_truth": 23,
+      "predicted": 22.0,
+      "raw_response": "22\n\n\n\n22\n\n\n\n22\n\n22\n\n22",
+      "absolute_error": 1.0,
+      "squared_error": 1.0
+    },
+    {
+      "question_id": "synthetic_glycerin_filled_166",
+      "gauge_type": "glycerin_filled",
+      "ground_truth": 5,
+      "predicted": 5.0,
+      "raw_response": "5\n\n\n\n5\n\n6\n\n6\n\n6\n\n6",
+      "absolute_error": 0.0,
+      "squared_error": 0.0
+    },
+    {
+      "question_id": "synthetic_standard_pressure_112",
+      "gauge_type": "standard_pressure",
+      "ground_truth": 3,
+      "predicted": 2.0,
+      "raw_response": "2\n\n\n\n2\n\n2\n\n2\n\n2\n\n2",
+      "absolute_error": 1.0,
+      "squared_error": 1.0
+    },
+    {
+      "question_id": "synthetic_standard_pressure_067",
+      "gauge_type": "standard_pressure",
+      "ground_truth": 64,
+      "predicted": 63.0,
+      "raw_response": "63\n\n\n\n63\n\n\n63\n\n\n\n\n63",
+      "absolute_error": 1.0,
+      "squared_error": 1.0
+    },
+    {
+      "question_id": "synthetic_standard_pressure_065",
+      "gauge_type": "standard_pressure",
+      "ground_truth": 41,
+      "predicted": 41.0,
+      "raw_response": "41\n\n\n\n41\n\n41\n\n\n\n\n41",
+      "absolute_error": 0.0,
+      "squared_error": 0.0
+    },
+    {
+      "question_id": "synthetic_standard_pressure_122",
+      "gauge_type": "standard_pressure",
+      "ground_truth": 53,
+      "predicted": 52.0,
+      "raw_response": "52\n\n\n\n52\n\n\n\n52\n5252",
+      "absolute_error": 1.0,
+      "squared_error": 1.0
+    },
+    {
+      "question_id": "synthetic_glycerin_filled_134",
+      "gauge_type": "glycerin_filled",
+      "ground_truth": 0,
+      "predicted": 0.0,
+      "raw_response": "0\n\n\n\n0\n\n\n\n0\n\n0\n\n0\n\n0",
+      "absolute_error": 0.0,
+      "squared_error": 0.0
+    },
+    {
+      "question_id": "synthetic_bimetal_thermo_128",
+      "gauge_type": "bimetal_thermo",
+      "ground_truth": 126,
+      "predicted": 124.0,
+      "raw_response": "124\n\n\n\n124\n\n\n\n\n124",
+      "absolute_error": 2.0,
+      "squared_error": 4.0
+    },
+    {
+      "question_id": "synthetic_glycerin_filled_129",
+      "gauge_type": "glycerin_filled",
+      "ground_truth": 80,
+      "predicted": 80.0,
+      "raw_response": "80\n\n\n\n80\n\n\n\n80\n\n80\n\n80",
+      "absolute_error": 0.0,
+      "squared_error": 0.0
+    },
+    {
+      "question_id": "synthetic_bimetal_thermo_160",
+      "gauge_type": "bimetal_thermo",
+      "ground_truth": 40,
+      "predicted": 38.0,
+      "raw_response": "38\n\n\n\n38\n\n\n\n38\n\n\n\n38",
+      "absolute_error": 2.0,
+      "squared_error": 4.0
+    },
+    {
+      "question_id": "synthetic_glycerin_filled_164",
+      "gauge_type": "glycerin_filled",
+      "ground_truth": 17,
+      "predicted": 18.0,
+      "raw_response": "18\n\n\n\n18\n\n18\n\n\n\n\n18",
+      "absolute_error": 1.0,
+      "squared_error": 1.0
+    },
+    {
+      "question_id": "synthetic_standard_pressure_014",
+      "gauge_type": "standard_pressure",
+      "ground_truth": 100,
+      "predicted": 100.0,
+      "raw_response": "100\n\n\n\n100\n\n\n\n100\n\n\n\n10",
+      "absolute_error": 0.0,
+      "squared_error": 0.0
+    },
+    {
+      "question_id": "synthetic_glycerin_filled_074",
+      "gauge_type": "glycerin_filled",
+      "ground_truth": 100,
+      "predicted": 100.0,
+      "raw_response": "100\n\n\n\n100\n\n\n\n100\n\n100",
+      "absolute_error": 0.0,
+      "squared_error": 0.0
+    },
+    {
+      "question_id": "synthetic_glycerin_filled_095",
+      "gauge_type": "glycerin_filled",
+      "ground_truth": 27,
+      "predicted": 27.0,
+      "raw_response": "27\n\n\n\n27\n\n27\n\n\n\n\n27",
+      "absolute_error": 0.0,
+      "squared_error": 0.0
+    },
+    {
+      "question_id": "synthetic_bimetal_thermo_055",
+      "gauge_type": "bimetal_thermo",
+      "ground_truth": 153,
+      "predicted": 151.0,
+      "raw_response": "151\n\n\n\n151\n\n\n\n\n151",
+      "absolute_error": 2.0,
+      "squared_error": 4.0
+    },
+    {
+      "question_id": "synthetic_standard_pressure_045",
+      "gauge_type": "standard_pressure",
+      "ground_truth": 31,
+      "predicted": 31.0,
+      "raw_response": "31\n\n\n\n31\n\n31",
+      "absolute_error": 0.0,
+      "squared_error": 0.0
+    },
+    {
+      "question_id": "synthetic_standard_pressure_003",
+      "gauge_type": "standard_pressure",
+      "ground_truth": 57,
+      "predicted": 57.0,
+      "raw_response": "57\n\n\n\n57\n\n\n\n57\n\n57\n\n57",
+      "absolute_error": 0.0,
+      "squared_error": 0.0
+    },
+    {
+      "question_id": "synthetic_standard_pressure_102",
+      "gauge_type": "standard_pressure",
+      "ground_truth": 53,
+      "predicted": 53.0,
+      "raw_response": "53\n\n\n\n53\n\n\n\n53\n\n53\n\n53",
+      "absolute_error": 0.0,
+      "squared_error": 0.0
+    },
+    {
+      "question_id": "synthetic_standard_pressure_188",
+      "gauge_type": "standard_pressure",
+      "ground_truth": 79,
+      "predicted": 80.0,
+      "raw_response": "80\n\n\n\n80\n\n\n\n80\n\n80\n\n80",
+      "absolute_error": 1.0,
+      "squared_error": 1.0
+    },
+    {
+      "question_id": "synthetic_bimetal_thermo_062",
+      "gauge_type": "bimetal_thermo",
+      "ground_truth": 1,
+      "predicted": 0.0,
+      "raw_response": "0\n\n\n\n0\n\n\n\n0\n\n\n\n0\n\n0",
+      "absolute_error": 1.0,
+      "squared_error": 1.0
+    },
+    {
+      "question_id": "synthetic_glycerin_filled_093",
+      "gauge_type": "glycerin_filled",
+      "ground_truth": 31,
+      "predicted": 31.0,
+      "raw_response": "31\n\n\n\n31\n\n\n\n31\n\n\n\n31",
+      "absolute_error": 0.0,
+      "squared_error": 0.0
+    },
+    {
+      "question_id": "synthetic_bimetal_thermo_123",
+      "gauge_type": "bimetal_thermo",
+      "ground_truth": 1,
+      "predicted": 0.0,
+      "raw_response": "0\n\n\n\n0\n\n\n\n0\n\n\n\n0\n\n0",
+      "absolute_error": 1.0,
+      "squared_error": 1.0
+    },
+    {
+      "question_id": "synthetic_bimetal_thermo_120",
+      "gauge_type": "bimetal_thermo",
+      "ground_truth": 146,
+      "predicted": 148.0,
+      "raw_response": "148\n\n\n\n148\n\n\n\n\n148",
+      "absolute_error": 2.0,
+      "squared_error": 4.0
+    },
+    {
+      "question_id": "synthetic_glycerin_filled_153",
+      "gauge_type": "glycerin_filled",
+      "ground_truth": 53,
+      "predicted": 52.0,
+      "raw_response": "52\n\n\n\n52\n\n\n\n52\n52\n\n52",
+      "absolute_error": 1.0,
+      "squared_error": 1.0
+    },
+    {
+      "question_id": "synthetic_glycerin_filled_154",
+      "gauge_type": "glycerin_filled",
+      "ground_truth": 33,
+      "predicted": 33.0,
+      "raw_response": "33\n\n\n\n33\n\n33\n\n\n\n33",
+      "absolute_error": 0.0,
+      "squared_error": 0.0
+    },
+    {
+      "question_id": "synthetic_bimetal_thermo_076",
+      "gauge_type": "bimetal_thermo",
+      "ground_truth": 147,
+      "predicted": 147.0,
+      "raw_response": "147\n\n\n\n147\n\n\n\n\n147",
+      "absolute_error": 0.0,
+      "squared_error": 0.0
+    },
+    {
+      "question_id": "synthetic_bimetal_thermo_116",
+      "gauge_type": "bimetal_thermo",
+      "ground_truth": 110,
+      "predicted": 110.0,
+      "raw_response": "110\n\n\n\n110\n\n110\n\n\n\n\n1",
+      "absolute_error": 0.0,
+      "squared_error": 0.0
+    },
+    {
+      "question_id": "synthetic_glycerin_filled_077",
+      "gauge_type": "glycerin_filled",
+      "ground_truth": 22,
+      "predicted": 21.0,
+      "raw_response": "21\n\n\n\n21\n\n\n21",
+      "absolute_error": 1.0,
+      "squared_error": 1.0
+    },
+    {
+      "question_id": "synthetic_bimetal_thermo_070",
+      "gauge_type": "bimetal_thermo",
+      "ground_truth": 82,
+      "predicted": 82.0,
+      "raw_response": "82\n\n\n\n82\n\n82\n\n\n\n\n82",
+      "absolute_error": 0.0,
+      "squared_error": 0.0
+    }
+  ]
+}

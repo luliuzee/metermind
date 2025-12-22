@@ -1,0 +1,1112 @@
+[
+  {
+    "question_id": "synthetic_bimetal_thermo_196",
+    "image_path": "images/bimetal_thermo_196.png",
+    "image_type": "bimetal_thermo",
+    "gauge_type": "bimetal_thermo",
+    "split": "synthetic",
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "text",
+            "text": "What numerical value is the needle pointing to?"
+          },
+          {
+            "type": "image",
+            "image_path": "images/bimetal_thermo_196.png"
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "53"
+          }
+        ]
+      }
+    ],
+    "ground_truth": {
+      "value": 53,
+      "unit": "\u00b0F"
+    },
+    "evaluator": "numeric_matching",
+    "evaluator_kwargs": "{\"value\": 53, \"tolerance\": 5, \"scale_max\": 250}"
+  },
+  {
+    "question_id": "synthetic_standard_pressure_194",
+    "image_path": "images/standard_pressure_194.png",
+    "image_type": "standard_pressure",
+    "gauge_type": "standard_pressure",
+    "split": "synthetic",
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "text",
+            "text": "What numerical value is the needle pointing to?"
+          },
+          {
+            "type": "image",
+            "image_path": "images/standard_pressure_194.png"
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "23"
+          }
+        ]
+      }
+    ],
+    "ground_truth": {
+      "value": 23,
+      "unit": "PSI"
+    },
+    "evaluator": "numeric_matching",
+    "evaluator_kwargs": "{\"value\": 23, \"tolerance\": 5, \"scale_max\": 100}"
+  },
+  {
+    "question_id": "synthetic_glycerin_filled_166",
+    "image_path": "images/glycerin_filled_166.png",
+    "image_type": "glycerin_filled",
+    "gauge_type": "glycerin_filled",
+    "split": "synthetic",
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "text",
+            "text": "What numerical value is the needle pointing to?"
+          },
+          {
+            "type": "image",
+            "image_path": "images/glycerin_filled_166.png"
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "5"
+          }
+        ]
+      }
+    ],
+    "ground_truth": {
+      "value": 5,
+      "unit": "PSI"
+    },
+    "evaluator": "numeric_matching",
+    "evaluator_kwargs": "{\"value\": 5, \"tolerance\": 5, \"scale_max\": 100}"
+  },
+  {
+    "question_id": "synthetic_standard_pressure_112",
+    "image_path": "images/standard_pressure_112.png",
+    "image_type": "standard_pressure",
+    "gauge_type": "standard_pressure",
+    "split": "synthetic",
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "text",
+            "text": "What numerical value is the needle pointing to?"
+          },
+          {
+            "type": "image",
+            "image_path": "images/standard_pressure_112.png"
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "3"
+          }
+        ]
+      }
+    ],
+    "ground_truth": {
+      "value": 3,
+      "unit": "PSI"
+    },
+    "evaluator": "numeric_matching",
+    "evaluator_kwargs": "{\"value\": 3, \"tolerance\": 5, \"scale_max\": 100}"
+  },
+  {
+    "question_id": "synthetic_standard_pressure_067",
+    "image_path": "images/standard_pressure_067.png",
+    "image_type": "standard_pressure",
+    "gauge_type": "standard_pressure",
+    "split": "synthetic",
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "text",
+            "text": "What numerical value is the needle pointing to?"
+          },
+          {
+            "type": "image",
+            "image_path": "images/standard_pressure_067.png"
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "64"
+          }
+        ]
+      }
+    ],
+    "ground_truth": {
+      "value": 64,
+      "unit": "PSI"
+    },
+    "evaluator": "numeric_matching",
+    "evaluator_kwargs": "{\"value\": 64, \"tolerance\": 5, \"scale_max\": 100}"
+  },
+  {
+    "question_id": "synthetic_standard_pressure_065",
+    "image_path": "images/standard_pressure_065.png",
+    "image_type": "standard_pressure",
+    "gauge_type": "standard_pressure",
+    "split": "synthetic",
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "text",
+            "text": "What numerical value is the needle pointing to?"
+          },
+          {
+            "type": "image",
+            "image_path": "images/standard_pressure_065.png"
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "41"
+          }
+        ]
+      }
+    ],
+    "ground_truth": {
+      "value": 41,
+      "unit": "PSI"
+    },
+    "evaluator": "numeric_matching",
+    "evaluator_kwargs": "{\"value\": 41, \"tolerance\": 5, \"scale_max\": 100}"
+  },
+  {
+    "question_id": "synthetic_standard_pressure_122",
+    "image_path": "images/standard_pressure_122.png",
+    "image_type": "standard_pressure",
+    "gauge_type": "standard_pressure",
+    "split": "synthetic",
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "text",
+            "text": "What numerical value is the needle pointing to?"
+          },
+          {
+            "type": "image",
+            "image_path": "images/standard_pressure_122.png"
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "53"
+          }
+        ]
+      }
+    ],
+    "ground_truth": {
+      "value": 53,
+      "unit": "PSI"
+    },
+    "evaluator": "numeric_matching",
+    "evaluator_kwargs": "{\"value\": 53, \"tolerance\": 5, \"scale_max\": 100}"
+  },
+  {
+    "question_id": "synthetic_glycerin_filled_134",
+    "image_path": "images/glycerin_filled_134.png",
+    "image_type": "glycerin_filled",
+    "gauge_type": "glycerin_filled",
+    "split": "synthetic",
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "text",
+            "text": "What numerical value is the needle pointing to?"
+          },
+          {
+            "type": "image",
+            "image_path": "images/glycerin_filled_134.png"
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "0"
+          }
+        ]
+      }
+    ],
+    "ground_truth": {
+      "value": 0,
+      "unit": "PSI"
+    },
+    "evaluator": "numeric_matching",
+    "evaluator_kwargs": "{\"value\": 0, \"tolerance\": 5, \"scale_max\": 100}"
+  },
+  {
+    "question_id": "synthetic_bimetal_thermo_128",
+    "image_path": "images/bimetal_thermo_128.png",
+    "image_type": "bimetal_thermo",
+    "gauge_type": "bimetal_thermo",
+    "split": "synthetic",
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "text",
+            "text": "What numerical value is the needle pointing to?"
+          },
+          {
+            "type": "image",
+            "image_path": "images/bimetal_thermo_128.png"
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "126"
+          }
+        ]
+      }
+    ],
+    "ground_truth": {
+      "value": 126,
+      "unit": "\u00b0F"
+    },
+    "evaluator": "numeric_matching",
+    "evaluator_kwargs": "{\"value\": 126, \"tolerance\": 5, \"scale_max\": 250}"
+  },
+  {
+    "question_id": "synthetic_glycerin_filled_129",
+    "image_path": "images/glycerin_filled_129.png",
+    "image_type": "glycerin_filled",
+    "gauge_type": "glycerin_filled",
+    "split": "synthetic",
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "text",
+            "text": "What numerical value is the needle pointing to?"
+          },
+          {
+            "type": "image",
+            "image_path": "images/glycerin_filled_129.png"
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "80"
+          }
+        ]
+      }
+    ],
+    "ground_truth": {
+      "value": 80,
+      "unit": "PSI"
+    },
+    "evaluator": "numeric_matching",
+    "evaluator_kwargs": "{\"value\": 80, \"tolerance\": 5, \"scale_max\": 100}"
+  },
+  {
+    "question_id": "synthetic_bimetal_thermo_160",
+    "image_path": "images/bimetal_thermo_160.png",
+    "image_type": "bimetal_thermo",
+    "gauge_type": "bimetal_thermo",
+    "split": "synthetic",
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "text",
+            "text": "What numerical value is the needle pointing to?"
+          },
+          {
+            "type": "image",
+            "image_path": "images/bimetal_thermo_160.png"
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "40"
+          }
+        ]
+      }
+    ],
+    "ground_truth": {
+      "value": 40,
+      "unit": "\u00b0F"
+    },
+    "evaluator": "numeric_matching",
+    "evaluator_kwargs": "{\"value\": 40, \"tolerance\": 5, \"scale_max\": 250}"
+  },
+  {
+    "question_id": "synthetic_glycerin_filled_164",
+    "image_path": "images/glycerin_filled_164.png",
+    "image_type": "glycerin_filled",
+    "gauge_type": "glycerin_filled",
+    "split": "synthetic",
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "text",
+            "text": "What numerical value is the needle pointing to?"
+          },
+          {
+            "type": "image",
+            "image_path": "images/glycerin_filled_164.png"
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "17"
+          }
+        ]
+      }
+    ],
+    "ground_truth": {
+      "value": 17,
+      "unit": "PSI"
+    },
+    "evaluator": "numeric_matching",
+    "evaluator_kwargs": "{\"value\": 17, \"tolerance\": 5, \"scale_max\": 100}"
+  },
+  {
+    "question_id": "synthetic_standard_pressure_014",
+    "image_path": "images/standard_pressure_014.png",
+    "image_type": "standard_pressure",
+    "gauge_type": "standard_pressure",
+    "split": "synthetic",
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "text",
+            "text": "What numerical value is the needle pointing to?"
+          },
+          {
+            "type": "image",
+            "image_path": "images/standard_pressure_014.png"
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "100"
+          }
+        ]
+      }
+    ],
+    "ground_truth": {
+      "value": 100,
+      "unit": "PSI"
+    },
+    "evaluator": "numeric_matching",
+    "evaluator_kwargs": "{\"value\": 100, \"tolerance\": 5, \"scale_max\": 100}"
+  },
+  {
+    "question_id": "synthetic_glycerin_filled_074",
+    "image_path": "images/glycerin_filled_074.png",
+    "image_type": "glycerin_filled",
+    "gauge_type": "glycerin_filled",
+    "split": "synthetic",
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "text",
+            "text": "What numerical value is the needle pointing to?"
+          },
+          {
+            "type": "image",
+            "image_path": "images/glycerin_filled_074.png"
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "100"
+          }
+        ]
+      }
+    ],
+    "ground_truth": {
+      "value": 100,
+      "unit": "PSI"
+    },
+    "evaluator": "numeric_matching",
+    "evaluator_kwargs": "{\"value\": 100, \"tolerance\": 5, \"scale_max\": 100}"
+  },
+  {
+    "question_id": "synthetic_glycerin_filled_095",
+    "image_path": "images/glycerin_filled_095.png",
+    "image_type": "glycerin_filled",
+    "gauge_type": "glycerin_filled",
+    "split": "synthetic",
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "text",
+            "text": "What numerical value is the needle pointing to?"
+          },
+          {
+            "type": "image",
+            "image_path": "images/glycerin_filled_095.png"
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "27"
+          }
+        ]
+      }
+    ],
+    "ground_truth": {
+      "value": 27,
+      "unit": "PSI"
+    },
+    "evaluator": "numeric_matching",
+    "evaluator_kwargs": "{\"value\": 27, \"tolerance\": 5, \"scale_max\": 100}"
+  },
+  {
+    "question_id": "synthetic_bimetal_thermo_055",
+    "image_path": "images/bimetal_thermo_055.png",
+    "image_type": "bimetal_thermo",
+    "gauge_type": "bimetal_thermo",
+    "split": "synthetic",
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "text",
+            "text": "What numerical value is the needle pointing to?"
+          },
+          {
+            "type": "image",
+            "image_path": "images/bimetal_thermo_055.png"
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "153"
+          }
+        ]
+      }
+    ],
+    "ground_truth": {
+      "value": 153,
+      "unit": "\u00b0F"
+    },
+    "evaluator": "numeric_matching",
+    "evaluator_kwargs": "{\"value\": 153, \"tolerance\": 5, \"scale_max\": 250}"
+  },
+  {
+    "question_id": "synthetic_standard_pressure_045",
+    "image_path": "images/standard_pressure_045.png",
+    "image_type": "standard_pressure",
+    "gauge_type": "standard_pressure",
+    "split": "synthetic",
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "text",
+            "text": "What numerical value is the needle pointing to?"
+          },
+          {
+            "type": "image",
+            "image_path": "images/standard_pressure_045.png"
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "31"
+          }
+        ]
+      }
+    ],
+    "ground_truth": {
+      "value": 31,
+      "unit": "PSI"
+    },
+    "evaluator": "numeric_matching",
+    "evaluator_kwargs": "{\"value\": 31, \"tolerance\": 5, \"scale_max\": 100}"
+  },
+  {
+    "question_id": "synthetic_standard_pressure_003",
+    "image_path": "images/standard_pressure_003.png",
+    "image_type": "standard_pressure",
+    "gauge_type": "standard_pressure",
+    "split": "synthetic",
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "text",
+            "text": "What numerical value is the needle pointing to?"
+          },
+          {
+            "type": "image",
+            "image_path": "images/standard_pressure_003.png"
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "57"
+          }
+        ]
+      }
+    ],
+    "ground_truth": {
+      "value": 57,
+      "unit": "PSI"
+    },
+    "evaluator": "numeric_matching",
+    "evaluator_kwargs": "{\"value\": 57, \"tolerance\": 5, \"scale_max\": 100}"
+  },
+  {
+    "question_id": "synthetic_standard_pressure_102",
+    "image_path": "images/standard_pressure_102.png",
+    "image_type": "standard_pressure",
+    "gauge_type": "standard_pressure",
+    "split": "synthetic",
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "text",
+            "text": "What numerical value is the needle pointing to?"
+          },
+          {
+            "type": "image",
+            "image_path": "images/standard_pressure_102.png"
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "53"
+          }
+        ]
+      }
+    ],
+    "ground_truth": {
+      "value": 53,
+      "unit": "PSI"
+    },
+    "evaluator": "numeric_matching",
+    "evaluator_kwargs": "{\"value\": 53, \"tolerance\": 5, \"scale_max\": 100}"
+  },
+  {
+    "question_id": "synthetic_standard_pressure_188",
+    "image_path": "images/standard_pressure_188.png",
+    "image_type": "standard_pressure",
+    "gauge_type": "standard_pressure",
+    "split": "synthetic",
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "text",
+            "text": "What numerical value is the needle pointing to?"
+          },
+          {
+            "type": "image",
+            "image_path": "images/standard_pressure_188.png"
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "79"
+          }
+        ]
+      }
+    ],
+    "ground_truth": {
+      "value": 79,
+      "unit": "PSI"
+    },
+    "evaluator": "numeric_matching",
+    "evaluator_kwargs": "{\"value\": 79, \"tolerance\": 5, \"scale_max\": 100}"
+  },
+  {
+    "question_id": "synthetic_bimetal_thermo_062",
+    "image_path": "images/bimetal_thermo_062.png",
+    "image_type": "bimetal_thermo",
+    "gauge_type": "bimetal_thermo",
+    "split": "synthetic",
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "text",
+            "text": "What numerical value is the needle pointing to?"
+          },
+          {
+            "type": "image",
+            "image_path": "images/bimetal_thermo_062.png"
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "1"
+          }
+        ]
+      }
+    ],
+    "ground_truth": {
+      "value": 1,
+      "unit": "\u00b0F"
+    },
+    "evaluator": "numeric_matching",
+    "evaluator_kwargs": "{\"value\": 1, \"tolerance\": 5, \"scale_max\": 250}"
+  },
+  {
+    "question_id": "synthetic_glycerin_filled_093",
+    "image_path": "images/glycerin_filled_093.png",
+    "image_type": "glycerin_filled",
+    "gauge_type": "glycerin_filled",
+    "split": "synthetic",
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "text",
+            "text": "What numerical value is the needle pointing to?"
+          },
+          {
+            "type": "image",
+            "image_path": "images/glycerin_filled_093.png"
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "31"
+          }
+        ]
+      }
+    ],
+    "ground_truth": {
+      "value": 31,
+      "unit": "PSI"
+    },
+    "evaluator": "numeric_matching",
+    "evaluator_kwargs": "{\"value\": 31, \"tolerance\": 5, \"scale_max\": 100}"
+  },
+  {
+    "question_id": "synthetic_bimetal_thermo_123",
+    "image_path": "images/bimetal_thermo_123.png",
+    "image_type": "bimetal_thermo",
+    "gauge_type": "bimetal_thermo",
+    "split": "synthetic",
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "text",
+            "text": "What numerical value is the needle pointing to?"
+          },
+          {
+            "type": "image",
+            "image_path": "images/bimetal_thermo_123.png"
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "1"
+          }
+        ]
+      }
+    ],
+    "ground_truth": {
+      "value": 1,
+      "unit": "\u00b0F"
+    },
+    "evaluator": "numeric_matching",
+    "evaluator_kwargs": "{\"value\": 1, \"tolerance\": 5, \"scale_max\": 250}"
+  },
+  {
+    "question_id": "synthetic_bimetal_thermo_120",
+    "image_path": "images/bimetal_thermo_120.png",
+    "image_type": "bimetal_thermo",
+    "gauge_type": "bimetal_thermo",
+    "split": "synthetic",
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "text",
+            "text": "What numerical value is the needle pointing to?"
+          },
+          {
+            "type": "image",
+            "image_path": "images/bimetal_thermo_120.png"
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "146"
+          }
+        ]
+      }
+    ],
+    "ground_truth": {
+      "value": 146,
+      "unit": "\u00b0F"
+    },
+    "evaluator": "numeric_matching",
+    "evaluator_kwargs": "{\"value\": 146, \"tolerance\": 5, \"scale_max\": 250}"
+  },
+  {
+    "question_id": "synthetic_glycerin_filled_153",
+    "image_path": "images/glycerin_filled_153.png",
+    "image_type": "glycerin_filled",
+    "gauge_type": "glycerin_filled",
+    "split": "synthetic",
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "text",
+            "text": "What numerical value is the needle pointing to?"
+          },
+          {
+            "type": "image",
+            "image_path": "images/glycerin_filled_153.png"
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "53"
+          }
+        ]
+      }
+    ],
+    "ground_truth": {
+      "value": 53,
+      "unit": "PSI"
+    },
+    "evaluator": "numeric_matching",
+    "evaluator_kwargs": "{\"value\": 53, \"tolerance\": 5, \"scale_max\": 100}"
+  },
+  {
+    "question_id": "synthetic_glycerin_filled_154",
+    "image_path": "images/glycerin_filled_154.png",
+    "image_type": "glycerin_filled",
+    "gauge_type": "glycerin_filled",
+    "split": "synthetic",
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "text",
+            "text": "What numerical value is the needle pointing to?"
+          },
+          {
+            "type": "image",
+            "image_path": "images/glycerin_filled_154.png"
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "33"
+          }
+        ]
+      }
+    ],
+    "ground_truth": {
+      "value": 33,
+      "unit": "PSI"
+    },
+    "evaluator": "numeric_matching",
+    "evaluator_kwargs": "{\"value\": 33, \"tolerance\": 5, \"scale_max\": 100}"
+  },
+  {
+    "question_id": "synthetic_bimetal_thermo_076",
+    "image_path": "images/bimetal_thermo_076.png",
+    "image_type": "bimetal_thermo",
+    "gauge_type": "bimetal_thermo",
+    "split": "synthetic",
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "text",
+            "text": "What numerical value is the needle pointing to?"
+          },
+          {
+            "type": "image",
+            "image_path": "images/bimetal_thermo_076.png"
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "147"
+          }
+        ]
+      }
+    ],
+    "ground_truth": {
+      "value": 147,
+      "unit": "\u00b0F"
+    },
+    "evaluator": "numeric_matching",
+    "evaluator_kwargs": "{\"value\": 147, \"tolerance\": 5, \"scale_max\": 250}"
+  },
+  {
+    "question_id": "synthetic_bimetal_thermo_116",
+    "image_path": "images/bimetal_thermo_116.png",
+    "image_type": "bimetal_thermo",
+    "gauge_type": "bimetal_thermo",
+    "split": "synthetic",
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "text",
+            "text": "What numerical value is the needle pointing to?"
+          },
+          {
+            "type": "image",
+            "image_path": "images/bimetal_thermo_116.png"
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "110"
+          }
+        ]
+      }
+    ],
+    "ground_truth": {
+      "value": 110,
+      "unit": "\u00b0F"
+    },
+    "evaluator": "numeric_matching",
+    "evaluator_kwargs": "{\"value\": 110, \"tolerance\": 5, \"scale_max\": 250}"
+  },
+  {
+    "question_id": "synthetic_glycerin_filled_077",
+    "image_path": "images/glycerin_filled_077.png",
+    "image_type": "glycerin_filled",
+    "gauge_type": "glycerin_filled",
+    "split": "synthetic",
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "text",
+            "text": "What numerical value is the needle pointing to?"
+          },
+          {
+            "type": "image",
+            "image_path": "images/glycerin_filled_077.png"
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "22"
+          }
+        ]
+      }
+    ],
+    "ground_truth": {
+      "value": 22,
+      "unit": "PSI"
+    },
+    "evaluator": "numeric_matching",
+    "evaluator_kwargs": "{\"value\": 22, \"tolerance\": 5, \"scale_max\": 100}"
+  },
+  {
+    "question_id": "synthetic_bimetal_thermo_070",
+    "image_path": "images/bimetal_thermo_070.png",
+    "image_type": "bimetal_thermo",
+    "gauge_type": "bimetal_thermo",
+    "split": "synthetic",
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "text",
+            "text": "What numerical value is the needle pointing to?"
+          },
+          {
+            "type": "image",
+            "image_path": "images/bimetal_thermo_070.png"
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "82"
+          }
+        ]
+      }
+    ],
+    "ground_truth": {
+      "value": 82,
+      "unit": "\u00b0F"
+    },
+    "evaluator": "numeric_matching",
+    "evaluator_kwargs": "{\"value\": 82, \"tolerance\": 5, \"scale_max\": 250}"
+  }
+]

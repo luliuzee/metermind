@@ -1,0 +1,46 @@
+{
+  "total": 30,
+  "valid_predictions": 30,
+  "parse_rate": 1.0,
+  "errors": 0,
+  "mse": 26.8083,
+  "mae": 2.8167,
+  "rmse": 5.1777,
+  "max_error": 24.0,
+  "min_error": 0.0,
+  "exact_match": 0.1667,
+  "within_1": 0.4667,
+  "within_2": 0.5667,
+  "within_5": 0.9,
+  "within_10": 0.9667,
+  "within_5_pct": 0.9,
+  "by_gauge_type": {
+    "standard_pressure": {
+      "total": 10,
+      "valid": 10,
+      "mse": 3.6,
+      "mae": 1.6,
+      "rmse": 1.8974,
+      "within_5": 1.0,
+      "within_10": 1.0
+    },
+    "bimetal_thermo": {
+      "total": 10,
+      "valid": 10,
+      "mse": 74.025,
+      "mae": 5.65,
+      "rmse": 8.6038,
+      "within_5": 0.7,
+      "within_10": 0.9
+    },
+    "glycerin_filled": {
+      "total": 10,
+      "valid": 10,
+      "mse": 2.8,
+      "mae": 1.2,
+      "rmse": 1.6733,
+      "within_5": 1.0,
+      "within_10": 1.0
+    }
+  }
+}
